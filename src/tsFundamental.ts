@@ -69,5 +69,36 @@ function parentFunct(): void {
 
 // TODO : Function
 // * a. Declaratif function
+// * >>--> namanya terdeklarasi sejak awal
+console.log(declaratifFunc(7, "Torvalds"));
+console.log(8);
+//>>--> dihoisting
+
+function declaratifFunc(id: number, name: string): void {
+  console.log("Empolye : ", id, "has a name : ", name);
+}
+
+console.log(declaratifFunc(7, "Torvalds"));
+console.log(8);
+
 // * b. Expressive function
+// * >>--> berupa expresi dan harus ditampung dalam variable
+
+// console.log(result(6, 7));
+// >>--> tidak di hoisting
+
+// ! tidak bisa mendeklarasikan type di variable
+const result = function (x: number, y: number): number {
+  return x * y;
+};
+
+console.log(result(6, 7)); // >>--> asigmen value pada variable result
+
 // * c. Arrow function
+// * >>-->
+// console.log(addResult(1, 2)); >>--> tidak di
+
+// ! tidak bisa mendeklarasikan type di variable
+const addResult = (x: number, y: number): number => x + y;
+
+console.log(addResult(1, 2));
