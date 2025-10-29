@@ -51,7 +51,7 @@ function rajaLokal(nama: string) {
 // console.log(namaRaja) --> Gak bisa
 // console.log(scopeGlobal); --> Bisa
 
-//* Lexical Scope
+//  * Lexical Scope
 //  * >>-->
 
 function parentFunct(): void {
@@ -102,3 +102,62 @@ console.log(result(6, 7)); // >>--> asigmen value pada variable result
 const addResult = (x: number, y: number): number => x + y;
 
 console.log(addResult(1, 2));
+
+console.log(`\n\n dataType yang gakbisa di node\n`);
+
+const vehicle = {
+  name: "Yamaha",
+
+  color: "Black",
+
+  type: {
+    engineType: "RX123",
+
+    tireType: "OX123",
+  },
+};
+
+console.log(vehicle.type.engineType);
+console.log("this.this");
+
+// const {
+//   name,
+//   color,
+//   type: { engineType, tireType },
+// } = vehicle;
+const {
+  type: { engineType, tireType },
+  ...sisa
+} = vehicle;
+
+console.log(sisa);
+
+type Users = {
+  readonly id: number;
+  name: string;
+  retrive?: boolean;
+};
+
+let objectUser: Users = {
+  id: 1,
+  name: "Asta",
+  retrive: false,
+};
+
+objectUser.name = "Yuno";
+console.log(objectUser);
+let objectUserCopy: Users = Object.assign({}, objectUser);
+objectUserCopy.name = "Yami";
+console.log(objectUser);
+console.log(objectUserCopy);
+
+const userPersonality = {
+  name: "Rizal",
+  hobbies: ["satu", "dua", "tiga"],
+};
+
+const {
+  hobbies: [, hobbies2],
+} = userPersonality;
+
+console.log(hobbies2);

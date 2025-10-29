@@ -12,6 +12,8 @@
     "types": [],
     // For nodejs:
     // "lib": ["esnext"],
+    "lib": ["ES2017.Object", "ES2024", "DOM"], // agar bisa object dan array copy
+
     // "types": ["node"],
     // and npm install -D @types/node
 
@@ -33,7 +35,7 @@
     // "noPropertyAccessFromIndexSignature": true,
 
     // Recommended Options
-    "strict": true,
+    "strict": true, // tidak membolehkan inputan null
     "jsx": "react-jsx",
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
