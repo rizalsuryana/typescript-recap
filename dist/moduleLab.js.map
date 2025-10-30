@@ -1,0 +1,1 @@
+{"version":3,"file":"moduleLab.js","sourceRoot":"","sources":["../src/moduleLab.ts"],"names":[],"mappings":"AAAA,MAAM,QAAQ,GAAG,MAAM,CAAC;AAExB,SAAS,WAAW,CAAC,SAAiB,EAAE,QAAgB;IACtD,OAAO,YAAY,GAAG,SAAS,GAAG,QAAQ,GAAG,YAAY,CAAC;AAC5D,CAAC;AAGD,OAAO,EAAE,QAAQ,EAAE,WAAW,EAAE,CAAC"}

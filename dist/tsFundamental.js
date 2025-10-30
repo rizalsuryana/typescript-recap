@@ -9,6 +9,7 @@ var __rest = (this && this.__rest) || function (s, e) {
         }
     return t;
 };
+import * as module from "./moduleLab.js";
 var x;
 let y = 4;
 const z = 5;
@@ -79,5 +80,7 @@ const userPersonality = {
 };
 const { hobbies: [, hobbies2], } = userPersonality;
 console.log(hobbies2);
-export {};
+console.log(">>----->> import export");
+console.log(module.fullName);
+console.log(module.getFullName("Linus", "Torvalds"));
 //# sourceMappingURL=tsFundamental.js.map

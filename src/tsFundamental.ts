@@ -1,5 +1,7 @@
 // TODO:  1. Execution context
 
+import * as module from "./moduleLab.js";
+
 var x;
 let y = 4;
 const z = 5;
@@ -161,3 +163,8 @@ const {
 } = userPersonality;
 
 console.log(hobbies2);
+
+// TODO : module export inmport
+console.log(">>----->> import export");
+console.log(module.fullName);
+console.log(module.getFullName("Linus", "Torvalds"));
