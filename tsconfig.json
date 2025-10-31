@@ -12,7 +12,7 @@
     "types": [],
     // For nodejs:
     // "lib": ["esnext"],
-    "lib": ["ES2017.Object", "ES2024", "DOM"], // agar bisa object dan array copy
+    "lib": ["ES2018", "DOM"], //  agar bisa finally di then, object dan array copy
 
     // "types": ["node"],
     // and npm install -D @types/node
